@@ -1,0 +1,14 @@
+{
+  "version": "0.1.1",
+  "description": "Find and uninstall Windows apps you no longer use.",
+  "license": "Proprietary",
+  "homepage": "https://github.com/deltabytesyt/PurgeIT-releases",
+  "url": "https://github.com/deltabytesyt/PurgeIT-releases/releases/download/v0.1.1/PurgeIT.exe",
+  "hash": "e889c79692d35e31ad7d41e91c5e23644662c854cb2b2f4b9786437f35e20096",
+  "shortcuts": [
+    [
+      "PurgeIT.exe",
+      "PurgeIT"
+    ]
+  ]
+}
